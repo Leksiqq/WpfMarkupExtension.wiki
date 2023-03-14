@@ -1,1 +1,1 @@
-будет создана
+# Класс ParameterizedResourceExtension
