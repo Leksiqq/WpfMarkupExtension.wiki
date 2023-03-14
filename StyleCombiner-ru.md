@@ -4,7 +4,7 @@
 * `<Style>`
 * `<l:StyleCombiner>` (предполагается, что объявлен префикс: `xmlns:l="clr-namespace:Net.Leksi.WpfMarkup;assembly=Net.Leksi.WpfMarkupExtension"`)
 * `<StaticResource>` с `ResourceKey`, ссылающимся на `<Style>`или `<l:StyleCombiner>`
-* `<l:ParameterizedResource>` с `ResourceKey`, ссылающимся на `<Style>`или `<l:StyleCombiner>` ([ParameterizedResource](../ParameterizedResource-ru))
+* `<l:ParameterizedResource>` ([ParameterizedResource](../ParameterizedResource-ru)) с `ResourceKey`, ссылающимся на `<Style>`или `<l:StyleCombiner>` 
 В результате в разметку возвращается объект типа `Style` с триггерами и сеттерами в порядке их появления в содержимом `<l:StyleCombiner>`.
 Это расширение даёт возможность применять стили, связанные с независимыми аспектами. Например, в [демо](../Демо) на вкладке «Demo1» кнопки в рядах имеют фон одного цвета, а в колонках - одинаковые рамки. Соответствующие ряду и колонке стили применяются независимо.
 
