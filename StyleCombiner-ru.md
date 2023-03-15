@@ -4,7 +4,7 @@
 * `<Style>`
 * `<l:StyleCombiner>` (предполагается, что объявлен префикс: `xmlns:l="clr-namespace:Net.Leksi.WpfMarkup;assembly=Net.Leksi.WpfMarkupExtension"`)
 * `<StaticResource>` с `ResourceKey`, ссылающимся на `<Style>`или `<l:StyleCombiner>`
-* `<l:ParameterizedResource>` ([ParameterizedResource](../ParameterizedResource-ru)) с `ResourceKey`, ссылающимся на `<Style>`или `<l:StyleCombiner>` 
+* `<l:ParameterizedResource>` ([ParameterizedResource](ParameterizedResource-ru)) с `ResourceKey`, ссылающимся на `<Style>`или `<l:StyleCombiner>` 
 
 В результате в разметку возвращается объект типа `Style` с триггерами и сеттерами в порядке их появления в содержимом `<l:StyleCombiner>`.
 
