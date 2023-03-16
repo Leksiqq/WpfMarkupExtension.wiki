@@ -12,4 +12,7 @@
 
 Кроме свойства `ResourceKey` (он же аргумент конструктора в случае употребления синтаксиса `{l:ParameterizedResource «ResourceKey» ... }` важными свойствами являются:
 * `Replaces` - массив строк, описывающий подстановки параметров. Варианты синтаксиса: 
-    * `{l:ParameterizedResource «ResourceKey», Replaces=$param1:replace1|$param2:replace2... }`,
+    * `{l:ParameterizedResource «ResourceKey», Replaces=$param1:replace1|$param2:replace2... }`
+    * ```
+<l:ParameterizedResource 
+```
