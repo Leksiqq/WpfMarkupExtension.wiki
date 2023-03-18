@@ -127,3 +127,4 @@ public override object ProvideValue(IServiceProvider serviceProvider)
 ```
 Очевидно, лишнего `IServiceProvider` здесь нет, так как аргумент метода `ProvideValue` не предоставляет те сервисы, которые конфигурируются перед созданием и запуском `Host`.
 
+Вероятно, есть ещё варианты.
