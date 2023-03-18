@@ -38,9 +38,11 @@ public MainWindow()
     <DataGrid.Resources>
         <DataTemplate x:Key="Actions">
             <StackPanel Orientation="Horizontal">
-                <Button Content="➖" Command="{Binding Value, Source={StaticResource RemoveCommand}}" ToolTip="Remove row">
+                <Button Content="➖" Command="{Binding Value, Source={StaticResource RemoveCommand}}" 
+                        ToolTip="Remove row">
                     <Button.CommandParameter>
-                         <MultiBinding Converter="{l:ParameterizedResource DataConverter}" ConverterParameter="RemoveCommandCanExecute">
+                         <MultiBinding Converter="{l:ParameterizedResource DataConverter}" 
+                                       ConverterParameter="RemoveCommandCanExecute">
                              <Binding Path="."/>
                              <Binding Path="Value" Source="{StaticResource IsEditable}"/>
                          </MultiBinding>
