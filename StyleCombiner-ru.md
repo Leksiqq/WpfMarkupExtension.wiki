@@ -63,4 +63,4 @@
                     </Button.Style>
                 </Button>
 
-Начало ([Обзор](Обзор)) Дальше ([ParameterizedResource](ParameterizedResource-ru))
+**Начало:** ([Обзор](Обзор)) **Дальше:** ([ParameterizedResource](ParameterizedResource-ru))
