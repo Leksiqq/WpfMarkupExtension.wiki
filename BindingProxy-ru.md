@@ -120,7 +120,8 @@ public MainWindow(IServiceProvider services)
 ```
 public override object ProvideValue(IServiceProvider serviceProvider)
 {
-    IServiceProvider hostServiceProvider = ((FindResource("ServiceProvider") as BindingProxy)!.Value as IServiceProvider)!;
+    IServiceProvider hostServiceProvider = 
+            ((FindResource("ServiceProvider") as BindingProxy)!.Value as IServiceProvider)!;
     ....
 }
 ```
