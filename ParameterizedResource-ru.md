@@ -80,4 +80,4 @@
 ### Пример
 В качестве примера предлагается проследить в [демо](Демо) на вкладке «Demo2» шаблоны `CellTemplateSelector` и `CellEditingTemplateSelector` в `DataGrid` и ресурсы для них в файле `Dictionary2.xaml`. 
 
-Раньше ([StyleCombiner](StyleCombiner-ru)) Начало ([Обзор](Обзор)) Дальше ([BindingProxy](BindingProxy-ru))
+**Раньше **([StyleCombiner](StyleCombiner-ru)) **Начало **([Обзор](Обзор)) **Дальше **([BindingProxy](BindingProxy-ru))
