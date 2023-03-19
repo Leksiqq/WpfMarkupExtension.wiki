@@ -5,6 +5,8 @@
     * `Path`
     * `ElementName`  
     * `ConverterParameter`
+    * `Source`  
+    * `XPath`
 * В элементах `<MultiBinding>`
     * `ConverterParameter`
 * В элементах `<l:ParameterizedResource>` (предполагается, что объявлен префикс: `xmlns:l="clr-namespace:Net.Leksi.WpfMarkup;assembly=Net.Leksi.WpfMarkupExtension"`)
