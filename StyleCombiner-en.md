@@ -65,4 +65,4 @@ In [demo](Demo) on the "Demo1" tab, the buttons in the rows have the same backgr
                     </Button.Style>
                 </Button>
 
-**Начало:** ([Overview](Overview)) **Дальше:** ([ParameterizedResource](ParameterizedResource-en))
+**Start:** ([Overview](Overview)) **Next:** ([ParameterizedResource](ParameterizedResource-en))
