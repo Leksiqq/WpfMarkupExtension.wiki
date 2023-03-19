@@ -1,12 +1,12 @@
-Библиотека **Net.Leksi.WpfMarkupExtension** предназначена для расширения разметки WPF. Она содержит несколько классов, которые могут оказаться полезными при разработке XAML. Все классы содержатся в пространстве имён `Net.Leksi.WpfMarkup`.
+The **Net.Leksi.WpfMarkupExtension** library is designed to extend WPF markup. It contains several classes that you may find useful when developing XAML. All classes are contained in the `Net.Leksi.WpfMarkup` namespace.
 
-* [StyleCombiner](StyleCombiner-ru) - позволяет применять несколько стилей к элементу без наследования.
-* [ParameterizedResource](ParameterizedResource-ru) - аналог `StaticResourceExtension`, позволяющий использовать ресурсы с параметрами, которые в разметке можно заменять различными значениями. 
-* [BindingProxy](BindingProxy-ru) - универсальный ресурс, способный служить ссылкой на любой объект или выступать в качестве привязки. 
-* [DataSwitch](DataSwitch-ru) - используется вместо большого количества `DataTrigger`, имеющих одну и ту же привязку, но различные пусковые значения. Сокращает как текст XAML, так и количество обращений к источнику привязки.
+* [StyleCombiner](StyleCombiner-en) - allows you to apply multiple styles to an element without inheritance.
+* [ParameterizedResource](ParameterizedResource-ru) - analogue of `StaticResourceExtension`, which allows using resources with parameters that can be replaced with different values in the markup.
+* [BindingProxy](BindingProxy-en) is a universal resource that can serve as a link to any object or act as a binding.
+* [DataSwitch](DataSwitch-ru) - used instead of a large number of `DataTrigger` that have the same binding but different trigger values. Reduces both the XAML text and the number of calls to the binding source.
 
-Ознакомиться со способом применения библиотеки можно с помощью [демо-приложения](Демо).
+You can learn how to use the library using the [demo application](Demo).
 
-Исходники лежат [здесь](../tree/master)
+Sources are [here](../tree/master)
 
-**Дальше:** ([StyleCombiner](StyleCombiner-ru))
+**Next:** ([StyleCombiner](StyleCombiner-en))
