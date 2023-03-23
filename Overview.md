@@ -11,4 +11,6 @@ You can learn how to use the library using the [demo application](Demo).
 
 Sources are [here](../tree/master)
 
+NuGet package: [Net.Leksi.WpfMarkupExtension](https://www.nuget.org/packages/Net.Leksi.WpfMarkupExtension/)
+
 **Next:** ([StyleCombiner](StyleCombiner-en))
