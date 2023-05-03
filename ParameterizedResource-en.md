@@ -81,6 +81,39 @@ or
 ```
 <l:ParameterizedResource ResourceKey="ResourceKeyValue", Strict="False"/>
 ```
+* `AsValueOfType` - variable of `Type` type, `null` by default. If not `null`, converts the value of `ResourceKey` to the specified type. Syntax options:
+      * in attribute - `{l:ParameterizedResource ResourceKeyValue, AsValueOfType={x:Type TypeName}... }`
+      * in element:
+```
+<l:ParameterizedResource ResourceKey="ResourceKeyValue", AsValueOfType="{x:Type TypeName}"/>
+```
+For example:
+```
+<DataGrid ItemsSource="{Binding KeysViewSource.View}" AutoGenerateColumns="False" Margin="10,10,10,10">
+      <DataGrid.Resources>
+          <local:KeyValueDataTemplateSelector x:Key="KeyValueTemplate" x:Shared="False"
+                  IsEditing="{l:ParameterizedResource $IsEditing, AsValueOfType={x:Type sys:Boolean}}">
+              <local:KeyValueDataTemplateSelector.View>
+                  <data template>
+                      <TextBlock Text="{Anchor2}"/>
+                  </Data Template>
+              </local:KeyValueDataTemplateSelector.View>
+              <local:KeyValueDataTemplateSelector.Edit>
+                  <data template>
+                      <TextBox Text="{Anchor2}"/>
+                  </Data Template>
+              </local:KeyValueDataTemplateSelector.Edit>
+          </local:KeyValueDataTemplateSelector>
+      </DataGrid.Resources>
+      <DataGrid.Columns>
+          <DataGridTextColumn Header="Key" Binding="{Binding Item1}" IsReadOnly="True"/>
+          <DataGridTemplateColumn Header="Value"
+                                              CellTemplateSelector="{l:ParameterizedResource KeyValueTemplate, Replaces=$IsEditing:False}"
+                                              CellEditingTemplateSelector="{l:ParameterizedResource KeyValueTemplate, Replaces=$IsEditing:True}"
+                                              />
+      </DataGrid.Columns>
+</DataGrid>
+```
 ### Example
 As an example, it is proposed to trace in [demo](Demo) on the tab "Demo2" the templates `CellTemplateSelector` and `CellEditingTemplateSelector` in `DataGrid` and resources for them in the file `Dictionary2.xaml`.
 
