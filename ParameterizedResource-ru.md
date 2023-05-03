@@ -106,9 +106,9 @@
     <DataGrid.Columns>
         <DataGridTextColumn Header="Ключ" Binding="{Binding Item1}" IsReadOnly="True"/>
         <DataGridTemplateColumn Header="Значение" 
-                                            CellTemplateSelector="{l:ParameterizedResource KeyValueTemplate, Replaces=$IsEditing:False}"
-                                            CellEditingTemplateSelector="{l:ParameterizedResource KeyValueTemplate, Replaces=$IsEditing:True}"
-                                            />
+            CellTemplateSelector="{l:ParameterizedResource KeyValueTemplate, Replaces=$IsEditing:False}"
+            CellEditingTemplateSelector="{l:ParameterizedResource KeyValueTemplate, Replaces=$IsEditing:True}"
+            />
     </DataGrid.Columns>
 </DataGrid>
 ```
