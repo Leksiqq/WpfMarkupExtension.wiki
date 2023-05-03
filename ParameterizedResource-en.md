@@ -114,7 +114,7 @@ For example:
       </DataGrid.Columns>
 </DataGrid>
 ```
-### Example
-As an example, it is proposed to trace in [demo](Demo) on the tab "Demo2" the templates `CellTemplateSelector` and `CellEditingTemplateSelector` in `DataGrid` and resources for them in the file `Dictionary2.xaml`.
+### Examples
+As examples, it is proposed to trace in [demo](Demo) on the tab "Demo2" the templates `CellTemplateSelector` and `CellEditingTemplateSelector` in `DataGrid` and resources for them in the file `Dictionary2.xaml`.
 
 **Before:** ([StyleCombiner](StyleCombiner-en)) **Start:**([Overview](Overview)) **Next:**([BindingProxy](BindingProxy-en))
