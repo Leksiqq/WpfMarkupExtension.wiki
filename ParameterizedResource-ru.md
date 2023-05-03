@@ -79,7 +79,41 @@
 ```
 <l:ParameterizedResource ResourceKey="ResourceKeyValue", Strict="False"/>
 ```
-### Пример
-В качестве примера предлагается проследить в [демо](Демо) на вкладке «Demo2» шаблоны `CellTemplateSelector` и `CellEditingTemplateSelector` в `DataGrid` и ресурсы для них в файле `Dictionary2.xaml`. 
+* `AsValueOfType` - переменная типа `Type`, по умолчанию `null`. Если не `null`, преобразует значение `ResourceKey` в указанный тип. Варианты синтаксиса: 
+    * в атрибуте - `{l:ParameterizedResource ResourceKeyValue, AsValueOfType={x:Type TypeName}... }`
+    * в элементе:
+```
+<l:ParameterizedResource ResourceKey="ResourceKeyValue", AsValueOfType="{x:Type TypeName}"/>
+```
+Например:
+```
+<DataGrid ItemsSource="{Binding KeysViewSource.View}" AutoGenerateColumns="False"  Margin="10,10,10,10">
+    <DataGrid.Resources>
+        <local:KeyValueDataTemplateSelector x:Key="KeyValueTemplate" x:Shared="False" 
+                IsEditing="{l:ParameterizedResource $IsEditing, AsValueOfType={x:Type sys:Boolean}}">
+            <local:KeyValueDataTemplateSelector.View>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Item2}"/>
+                </DataTemplate>
+            </local:KeyValueDataTemplateSelector.View>
+            <local:KeyValueDataTemplateSelector.Edit>
+                <DataTemplate>
+                    <TextBox Text="{Binding Item2}"/>
+                </DataTemplate>
+            </local:KeyValueDataTemplateSelector.Edit>
+        </local:KeyValueDataTemplateSelector>
+    </DataGrid.Resources>
+    <DataGrid.Columns>
+        <DataGridTextColumn Header="Ключ" Binding="{Binding Item1}" IsReadOnly="True"/>
+        <DataGridTemplateColumn Header="Значение" 
+                                            CellTemplateSelector="{l:ParameterizedResource KeyValueTemplate, Replaces=$IsEditing:False}"
+                                            CellEditingTemplateSelector="{l:ParameterizedResource KeyValueTemplate, Replaces=$IsEditing:True}"
+                                            />
+    </DataGrid.Columns>
+</DataGrid>
+```
+
+### Примеры
+В качестве примеров предлагается проследить в [демо](Демо) на вкладке «Demo2» шаблоны `CellTemplateSelector` и `CellEditingTemplateSelector` в `DataGrid` и ресурсы для них в файле `Dictionary2.xaml`. 
 
 **Раньше:** ([StyleCombiner](StyleCombiner-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([BindingProxy](BindingProxy-ru))
