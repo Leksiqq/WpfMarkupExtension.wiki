@@ -95,12 +95,12 @@ For example:
                   IsEditing="{l:ParameterizedResource $IsEditing, AsValueOfType={x:Type sys:Boolean}}">
               <local:KeyValueDataTemplateSelector.View>
                   <data template>
-                      <TextBlock Text="{Anchor2}"/>
+                      <TextBlock Text="{Binding Item2}"/>
                   </Data Template>
               </local:KeyValueDataTemplateSelector.View>
               <local:KeyValueDataTemplateSelector.Edit>
                   <data template>
-                      <TextBox Text="{Anchor2}"/>
+                      <TextBox Text="{Binding Item2}"/>
                   </Data Template>
               </local:KeyValueDataTemplateSelector.Edit>
           </local:KeyValueDataTemplateSelector>
