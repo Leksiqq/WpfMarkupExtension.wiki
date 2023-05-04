@@ -82,8 +82,8 @@ or
 <l:ParameterizedResource ResourceKey="ResourceKeyValue", Strict="False"/>
 ```
 * `AsValueOfType` - variable of `Type` type, `null` by default. If not `null`, converts the value of `ResourceKey` to the specified type. Syntax options:
-      * in attribute - `{l:ParameterizedResource ResourceKeyValue, AsValueOfType={x:Type TypeName}... }`
-      * in element:
+    * in attribute - `{l:ParameterizedResource ResourceKeyValue, AsValueOfType={x:Type TypeName}... }`
+    * in element:
 ```
 <l:ParameterizedResource ResourceKey="ResourceKeyValue", AsValueOfType="{x:Type TypeName}"/>
 ```
