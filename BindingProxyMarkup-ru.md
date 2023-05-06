@@ -35,6 +35,6 @@ public AboutConverter(IValueConverter converter)
 </StackPanel>
 
 ```
-Этот пример взят из [Демо](Demo-ru)
+Этот пример взят из [Демо](Демо)
 
 **Раньше:** ([BindingProxy](BindingProxy-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([IUniversalConverter](IUniversalConverter-ru))
