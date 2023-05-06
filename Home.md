@@ -1,6 +1,6 @@
 Приветствую на странице библиотеки **Net.Leksi.WpfMarkupExtension**!
 
-[Обзор](Обзор) ● [StyleCombiner](StyleCombiner-ru) ● [ParameterizedResource](ParameterizedResource-ru) ● [BindingProxy](BindingProxy-ru) ● [DataSwitch](DataSwitch-ru) ● [Демо-приложение](Демо)
+[Обзор](Обзор) ● [StyleCombiner](StyleCombiner-ru) ● [ParameterizedResource](ParameterizedResource-ru) ● [BindingProxy](BindingProxy-ru) ● [BindingProxyMarkup](BindingProxyMarkup-ru) ● [IUniversalConverter](IUniversalConverter-ru) ● [DataSwitch](DataSwitch-ru) ● [Демо-приложение](Демо)
 
 Welcome to the **Net.Leksi.WpfMarkupExtension** library page!
 
