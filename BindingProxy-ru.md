@@ -88,7 +88,8 @@ public string FieldName { get; set; } = null!;
 ...
 public override DataTemplate SelectTemplate(object item, DependencyObject container)
 {
-    if (item is DataHolder row && typeof(DataHolder).GetProperty(FieldName.ToString()!)?.GetValue(row) is FieldHolder field)
+    if (item is DataHolder row 
+        && typeof(DataHolder).GetProperty(FieldName.ToString()!)?.GetValue(row) is FieldHolder field)
     {
         if(container is ContentPresenter cp && cp.FindResource("CurrentEditedItem") is BindingProxy bp)
         {
