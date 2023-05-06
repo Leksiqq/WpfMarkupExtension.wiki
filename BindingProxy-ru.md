@@ -139,7 +139,8 @@ public override object ProvideValue(IServiceProvider serviceProvider)
 <Window.Resources>
     <ResourceDictionary>
         ...
-        <l:BindingProxy x:Key="BoundPropertyResourceKey" Name="BoundPropertyParameterName" Value={Binding BoundProperty}/>
+        <l:BindingProxy x:Key="BoundPropertyResourceKey" Name="BoundPropertyParameterName" 
+           Value={Binding BoundProperty}/>
         ...
     </ResourceDictionary>
 </Window.Resources>
@@ -185,4 +186,4 @@ public override object Convert(object value, Type targetType, object parameter, 
 ```
 Вероятно, есть ещё варианты.
 
-**Раньше:** ([ParameterizedResource](ParameterizedResource-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([DataSwitch](DataSwitch-ru))
+**Раньше:** ([ParameterizedResource](ParameterizedResource-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([BindingProxyMarkup](BindingProxyMarkup-ru))
