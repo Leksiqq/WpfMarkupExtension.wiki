@@ -2,6 +2,8 @@
 Универсальный ресурс, который можно использовать в различных ситуациях. 
 ### Свойства
 * `Value` - получает и возвращает любой объект, может быть как целевым свойством, так и источником привязки.
+* `Name` - необязательное свойство типа `String`, может использоваться для различения нескольких объектов, например, при передаче в качестве параметра в конвертер (смотри Пример 4).
+* `Type` - необязательное свойство типа `Type`, может использоваться для передачи информации об ожидаемом типе значения. На поведение не влияет.
 ### Примеры
 #### Пример 1. 
 Разместить ресурс в ресурсах окна, связав его с каким-либо свойством `DataContext` окна. В ресурсах `DataGrid` или `ComboBox` при разметке шаблонов при необходимости получить привязку к этому свойству, не занимаясь поиском `DataContext` окна (так как в шаблонах `DataContext` - это текущий элемент коллекции).
@@ -129,6 +131,58 @@ public override object ProvideValue(IServiceProvider serviceProvider)
 ```
 Очевидно, лишнего `IServiceProvider` здесь нет, так как аргумент метода `ProvideValue` не предоставляет те сервисы, которые конфигурируются перед созданием и запуском `Host`.
 
+#### Пример 4
+Этот вариант использования в демо отсутствует, но может оказаться полезным. Здесь `BindingProxy` используется для передачи параметра или даже массива параметров в конвертер:
+В `MainWindow.xaml`:
+```
+...
+<Window.Resources>
+    <ResourceDictionary>
+        ...
+        <l:BindingProxy x:Key="BoundPropertyResourceKey" Name="BoundPropertyParameterName" Value={Binding BoundProperty}/>
+        ...
+    </ResourceDictionary>
+</Window.Resources>
+...
+<TextBlock ...>
+    <TextBlock.Text>
+        <Binding Path="SomePath" Converter="{local:SomeConverter}">
+            <Binding.ConverterParameter>
+                <x:Array Type="l:BindingProxy">
+                    <!-- Параметр, по которому выбираем способ обработки -->
+                    <l:BindingProxy Value="SelectorParameter"/> 
+                    <!-- Параметр, содержащий значение BoundProperty -->
+                    <StaticResource ResourceKey="BoundPropertyResourceKey"/> 
+                    <!-- Параметр с логическим флагом,  -->
+                    <l:BindingProxy Name="BooleanFlag" Value="True" Type="{x:Type sys:Boolean}"/>
+                </x:Array>
+            </Binding.ConverterParameter>
+        </Binding>
+    </TextBlock.Text>
+</TextBlock>
+
+```
+В `SomeConverter.cs`:
+```
+...
+public override object Convert(object value, Type targetType, object parameter, CultureInfo culture)
+{
+    if(parameter is BindingProxy[] parameters && parameters.Length > 0)
+    {
+        switch(parameters[0].Value)
+        {
+            case "SelectorParameter":
+                if(parameters.Where(p => "BooleanFlag".Equals(p.Name)).Select(p => ).FirstValueOrDefault
+                break;
+            ....
+        }
+        Dictionary<string, object?> parameters = TakeParameters(parameter);
+        object selector = parameters[string.Empty]!;
+        return Convert(value, targetType, selector, parameters, culture);
+    }
+}
+...
+```
 Вероятно, есть ещё варианты.
 
 **Раньше:** ([ParameterizedResource](ParameterizedResource-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([DataSwitch](DataSwitch-ru))
