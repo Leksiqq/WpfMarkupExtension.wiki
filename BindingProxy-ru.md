@@ -78,7 +78,8 @@ public MainWindow()
 {
     ...
     InitializeComponent();
-    (FindResource("DataConverter") as DataConverter)!.CurrentEditedItem = FindResource("CurrentEditedItem") as BindingProxy;
+    (FindResource("DataConverter") as DataConverter)!.CurrentEditedItem = 
+        FindResource("CurrentEditedItem") as BindingProxy;
 }
 ```
 При включении редактирования ячейки вызывается `DataTemplateSelector`, который знает, _что_ в данный момент редактируется и помещает ссылку в ресурс `CurrentEditedItem`. В `TableDataTemplateSelector.cs`:
