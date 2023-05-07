@@ -5,9 +5,9 @@ The **Net.Leksi.WpfMarkupExtension** library is designed to extend WPF markup. I
 * [StyleCombiner](StyleCombiner-en) - allows you to apply multiple styles to an element without inheritance.
 * [ParameterizedResource](ParameterizedResource-en) - analogue of `StaticResourceExtension`, which allows using resources with parameters that can be replaced with different values in the markup.
 * [BindingProxy](BindingProxy-en) is a universal resource that can serve as a link to any object or act as a binding.
-
 * [BindingProxyMarkup](BindingProxyMarkup-ru) - used when you need to place a binding value where a markup extension is required.
-* [IUniversalConverter](IUniversalConverter-ru) - partial implementation of the `System.Windows.Data.IValueConverter` and `System.Windows.Data.IMultiValueConverter` interfaces designed to create _Switch_-converters.* [DataSwitch](DataSwitch-en) - used instead of a large number of `DataTrigger` that have the same binding but different trigger values. Reduces both the XAML text and the number of calls to the binding source.
+* [IUniversalConverter](IUniversalConverter-ru) - partial implementation of the `System.Windows.Data.IValueConverter` and `System.Windows.Data.IMultiValueConverter` interfaces designed to create _Switch_-converters.
+* [DataSwitch](DataSwitch-en) - used instead of a large number of `DataTrigger` that have the same binding but different trigger values. Reduces both the XAML text and the number of calls to the binding source.
 
 You can learn how to use the library using the [demo application](Demo).
 
