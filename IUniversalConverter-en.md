@@ -15,8 +15,8 @@ This assumes that the original `parameter` is not `null` and a non-empty array, 
 - If `parameter` is not an array, then it is replaced by an array of one `parameter` element.
 - If `parameter` (possibly after array replacement) is `BindingProxy[]`, then `parameters` is a dictionary with elements `{<Key>, ((BindingProxy)parameter).Value}`, where `<Key>` - either `((BindingProxy)parameter).Name`, if defined, or `<element ordinal>.ToString()`.
 - Otherwise, the array of objects is replaced with an array of string representations of these objects, and `parameters` is a dictionary with elements `{<Key>, <Value>}`, where
-     - If the element contains the character `:`, then `<Key> is the substring before the `:`, and `<Value>` is the substring after the first `:`.
-     - Otherwise, `<Key> is `<element number>.ToString()`, and `<Value>` is the element itself.
+     - If the element contains the character `:`, then `<Key> is the substring before the `:`, and `&lt;Value&gt;` is the substring after the first `:`.
+     - Otherwise, `<Key> is `&lt;element number&gt;.ToString()`, and `&lt;Value&gt;` is the element itself.
 - `selector` takes the value of the first element encountered.
 
 
