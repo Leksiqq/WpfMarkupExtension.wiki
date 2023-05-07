@@ -130,6 +130,60 @@ public override object ProvideValue(IServiceProvider serviceProvider)
 ```
 Obviously, there is no extra `IServiceProvider` here, since the argument of the `ProvideValue` method does not provide those services that are configured before creating and starting the `Host`.
 
+#### Example 4
+This use case is not included in the demo, but it might be useful. Here `BindingProxy` is used to pass a parameter or even an array of parameters to the converter:
+In `MainWindow.xaml`:
+```
+...
+<Window.Resources>
+     <ResourceDictionary>
+         ...
+         <l:BindingProxy x:Key="BoundPropertyResourceKey" Name="BoundPropertyParameterName"
+            Value={Binding BoundProperty}/>
+         ...
+     </ResourceDictionary>
+</Window.Resources>
+...
+<TextBlock ...>
+     <TextBlock.Text>
+         <Binding Path="SomePath" Converter="{local:SomeConverter}">
+             <Binding.ConverterParameter>
+                 <x:Array Type="l:BindingProxy">
+                     <!-- Parameter by which we select the processing method -->
+                     <l:BindingProxy Value="SelectorParameter"/>
+                     <!-- Parameter containing BoundProperty value -->
+                     <StaticResourceResourceKey="BoundPropertyResourceKey"/>
+                     <!-- Parameter with boolean flag, -->
+                     <l:BindingProxy Name="BooleanFlag" Value="True" Type="{x:Type sys:Boolean}"/>
+                 </x:Array>
+             </Binding.ConverterParameter>
+         </Binding>
+     </TextBlock.Text>
+</TextBlock>
+
+```
+In `SomeConverter.cs`:
+```
+...
+public override object Convert(object value, Type targetType, object parameter, CultureInfo culture)
+{
+     if(parameter is BindingProxy[] parameters && parameters.Length > 0)
+     {
+         switch(parameters[0].Value)
+         {
+             case "SelectorParameter":
+                 if(parameters.Where(p => "BooleanFlag".Equals(p.Name)).Select(p => ).FirstValueOrDefault()
+                 break;
+             ....
+         }
+         Dictionary<string, object?> parameters = TakeParameters(parameter);
+         object selector = parameters[string.Empty]!;
+         return Convert(value, targetType, selector, parameters, culture);
+     }
+}
+...
+```
+
 There are probably more options.
 
 **Before:** ([ParameterizedResource](ParameterizedResource-en)) **Start:**([Overview](Overview)) **Next:**([DataSwitch](DataSwitch-en))
