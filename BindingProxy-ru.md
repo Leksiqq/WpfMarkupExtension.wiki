@@ -175,7 +175,7 @@ public override object Convert(object value, Type targetType, object parameter, 
         switch(parameters[0].Value)
         {
             case "SelectorParameter":
-                if(parameters.Where(p => "BooleanFlag".Equals(p.Name)).Select(p => ).FirstValueOrDefault
+                if(parameters.Where(p => "BooleanFlag".Equals(p.Name)).Select(p => ).FirstValueOrDefault()
                 break;
             ....
         }
