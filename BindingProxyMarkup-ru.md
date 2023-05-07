@@ -6,7 +6,7 @@
 #### Пример 1. 
 Пусть нам нужно использовать конкретный экземпляр конвертера или разные конвертеры, в зависимости от каких-то условий.
 
-В `SomeWindow.xaml.cs`:
+В `AboutConverter.xaml.cs`:
 ```
 ...
 public IValueConverter Converter { get; init; }
@@ -19,7 +19,7 @@ public AboutConverter(IValueConverter converter)
 ...
 ```
 
-В `SomeWindow.xaml`:
+В `AboutConverter.xaml`:
 ```
 <Window.Resources>
     <ResourceDictionary>
@@ -27,14 +27,39 @@ public AboutConverter(IValueConverter converter)
         <l:BindingProxyMarkup x:Key="Converter" BindingProxy="{StaticResource ConverterProxy}"/>
     </ResourceDictionary>
 </Window.Resources>
-<StackPanel Orientation="Horizontal">
-    <TextBlock Text="Используется " 
+<DockPanel LastChildFill="True">
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center">
+        <TextBlock Text="Используется " FontSize="24"
                    Foreground="{Binding Converter={StaticResource Converter}, ConverterParameter=Color}"/>
-    <TextBlock Text="{Binding Converter, Converter={StaticResource Converter}, ConverterParameter=Type}"
+        <TextBlock Text="{Binding Converter, Converter={StaticResource Converter}, ConverterParameter=Type}"
+                   FontSize="24"
                    Foreground="{Binding Converter={StaticResource Converter}, ConverterParameter=Color}"/>
-</StackPanel>
-
+    </StackPanel>
+</DockPanel>
+```
+В `MainWindow.xaml` нажатие соответствующей кнопки приводит к выбору конвертера для открывающегося диалога:
+```
+    <Button x:Name="Red" Content="Красный конвертер" Click="AboutConverter_Click"  Margin="10,10,10,10"/>
+    <Button x:Name="Blue" Content="Синий конвертер" Click="AboutConverter_Click"  Margin="10,10,10,10"/>
+```
+В `MainWindow.xaml.cs`:
+```
+private void AboutConverter_Click(object sender, RoutedEventArgs e)
+{
+    if(sender is Button button) 
+    {
+        switch(button.Name) 
+        {
+            case "Red":
+                new AboutConverter(new RedConverter()).ShowDialog();
+                break;
+            case "Blue":
+                new AboutConverter(new BlueConverter()).ShowDialog();
+                break;
+        }
+    }
+}
 ```
 Этот пример взят из [Демо](Демо).
 
-**Раньше:** ([BindingProxy](BindingProxy-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([IUniversalConverter](IUniversalConverter-ru))
+**Раньше:** ([BindingProxy](BindingProxy-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([IUniversalConverter](IUniversalConverter-ru))
