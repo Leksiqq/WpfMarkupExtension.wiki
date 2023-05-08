@@ -17,7 +17,7 @@ The original `parameter` is converted to `object selector` and `Dictionary<strin
 - Otherwise, the array of objects is replaced with an array of string representations of these objects, and `parameters` is a dictionary with elements `{<Key>, <Value>}`, where
      - If the element contains the character `:`, then `<Key>` is the substring before the `:`, and `<Value>` is the substring after the first `:`.
      - Otherwise, `<Key>` is `<element number>.ToString()`, and `<Value>` is the element itself.
-- `selector` takes the value of the first element encountered.
+- `selector` takes the value of the first element encountered in the resulting array.
 
 
 
