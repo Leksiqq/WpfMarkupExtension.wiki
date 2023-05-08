@@ -7,7 +7,7 @@ object ConvertBack(object value, Type targetType, object selector, Dictionary<st
 object ConvertMulti(object[] values, Type targetType, object selector, Dictionary<string, object?> parameters, CultureInfo culture);
 object[] ConvertMultiBack(object value, Type[] targetTypes, object selector, Dictionary<string, object?> parameters, CultureInfo culture);
 ```
-При этом предполагается, что исходный `parameter` - не `null` и непустой массив, который преобразуется в `object selector` и `Dictionary<string, object?> parameters` по следующему правилу:
+Исходный `parameter` преобразуется в `object selector` и `Dictionary<string, object?> parameters` по следующему правилу:
 
 - Если `parameter` является строкой, содержащей символы `|`, то `parameters` - массив строк после разбиения по этому символу.
 - Если `parameter` не является массивом, то он заменяется массивом из одного элемента `parameter`.
