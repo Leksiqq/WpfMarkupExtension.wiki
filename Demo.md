@@ -26,7 +26,13 @@ The application consists of one window with three tabs.
 ![TabItem.Demo3](3-1.png)
 
 If you enter numbers from 1 to 4 in the field, the corresponding numeral in Russian will be displayed in the lines below, obtained in two ways - the usual `<DataTrigger>` and `<DataSwitch>`, if you enter something other than an empty string, the phrase is displayed "I can't understand", also received in both ways.
-![TabItem.Demo3](3-2.png) ![TabItem.Demo3](3-3.png)
+![TabItem.Demo3](3-2.png) 
+
+When the "Развернуть" checkbox is selected, an expanded line is displayed below it, since the corresponding property changes in the converter.
+![TabItem.Demo3](3-3.png)
+
+When you click on the "Красный конвертер" or "Синий конвертер" button, a dialog box opens with the corresponding converter connected.
+![TabItem.Demo3](3-4.png)![TabItem.Demo3](3-5.png)
 
 Calls to the `Text` property of the `TextBox` element are displayed on the console peeking out from behind the window through the converter with the appropriate parameters, and it is clear that in the case of `<DataSwitch>` the call occurs once, and in the case of `<DataTrigger>` - number of times equal to the number of options.
 
