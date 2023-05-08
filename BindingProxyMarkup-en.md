@@ -11,9 +11,9 @@ Suppose we need to use a specific instance of the converter or different convert
 In `AboutConverter.xaml.cs`:
 ```
 ...
-public IValueConverter { get; init; }
+public IUniversalConverter { get; init; }
 
-public AboutConverter(IValueConverter converter)
+public AboutConverter(IUniversalConverter converter)
 {
      Converter = Converter;
      InitializeComponent();
