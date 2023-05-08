@@ -9,7 +9,7 @@ object ConvertBack(object value, Type targetType, object selector, Dictionary<st
 object ConvertMulti(object[] values, Type targetType, object selector, Dictionary<string, object?> parameters, CultureInfo culture);
 object[] ConvertMultiBack(object value, Type[] targetTypes, object selector, Dictionary<string, object?> parameters, CultureInfo culture);
 ```
-This assumes that the original `parameter` is not `null` and a non-empty array, which is converted to `object selector` and `Dictionary<string, object?> parameters` according to the following rule:
+The original `parameter` is converted to `object selector` and `Dictionary<string, object?> parameters` according to the following rule:
 
 - If `parameter` is a string containing the characters `|`, then `parameters` is an array of strings after splitting on that character.
 - If `parameter` is not an array, then it is replaced by an array of one `parameter` element.
