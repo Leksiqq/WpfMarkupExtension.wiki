@@ -9,9 +9,9 @@
 В `AboutConverter.xaml.cs`:
 ```
 ...
-public IValueConverter Converter { get; init; }
+public IUniversalConverterConverter { get; init; }
 
-public AboutConverter(IValueConverter converter)
+public AboutConverter(IUniversalConverterconverter)
 {
     Converter = converter;
     InitializeComponent();
