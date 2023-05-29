@@ -10,7 +10,8 @@
     <TextBlock.Style>
         <Style TargetType="TextBlock">
             <Style.Triggers>
-                <l:DataSwitch Binding="{Binding Text, ElementName=T1, Converter={l:ParameterizedResource DataConverter},
+                <l:DataSwitch Binding="{Binding Text, ElementName=T1, 
+                          Converter={l:ParameterizedResource DataConverter},
                           ConverterParameter=T1Text|DataSwitch, Mode=OneWay}">
                     <DataTrigger Value="1">
                         <Setter Property="Text" Value="Один"/>
