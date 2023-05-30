@@ -188,4 +188,4 @@ public override object Convert(object value, Type targetType, object parameter, 
 ```
 Вероятно, есть ещё варианты.
 
-**Раньше:** ([ParameterizedResource](ParameterizedResource-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([BindingProxyMarkup](BindingProxyMarkup-ru))
+**Раньше:** ([XamlServiceProviderCatcher](XamlServiceProviderCatcher-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([BindingProxyMarkup](BindingProxyMarkup-ru))
