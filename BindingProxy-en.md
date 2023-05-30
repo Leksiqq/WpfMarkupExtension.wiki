@@ -186,4 +186,4 @@ public override object Convert(object value, Type targetType, object parameter, 
 
 There are probably more options.
 
-**Before:** ([ParameterizedResource](ParameterizedResource-en)) **Start:**([Overview](Overview)) **Next:**([BindingProxyMarkup](BindingProxyMarkup-en))
+**Before:** ([XamlServiceProviderCatcher](XamlServiceProviderCatcher-en)) **Start:**([Overview](Overview)) **Next:**([BindingProxyMarkup](BindingProxyMarkup-en))
