@@ -32,4 +32,4 @@
 ```
 
 
-**Раньше:** ([ParameterizedResourceExtension](ParameterizedResourceExtension-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([BindingProxy](BindingProxy-ru))
+**Раньше:** ([ParameterizedResourceExtension](ParameterizedResource-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([BindingProxy](BindingProxy-ru))
