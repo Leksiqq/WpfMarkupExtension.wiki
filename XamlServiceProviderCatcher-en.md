@@ -34,4 +34,4 @@ In `MainWindow.xaml.cs`:
 ```
 
 
-**Before:** ([ParameterizedResourceExtension](ParameterizedResourceExtension-en)) **Start:**([Overview](Overview)) **Next:**([BindingProxy](BindingProxy-en))
+**Before:** ([ParameterizedResource](ParameterizedResource-en)) **Start:**([Overview](Overview)) **Next:**([BindingProxy](BindingProxy-en))
