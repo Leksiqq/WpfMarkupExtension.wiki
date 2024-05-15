@@ -44,4 +44,4 @@ in the [demo](Demo) on the "Demo3" tab, calls to the calculation of the binding 
 
 
 
-**Before:** ([BindingProxy](BindingProxy-en)) **Start:**([Overview](Overview)) **Next:**([Demo](Demo))
+**Before:** ([BindingProxy](BindingProxy-en)) **Start:**([Overview](Overview)) **Next:**([BoolExpressionConverter](BoolExpressionConverter-en))
