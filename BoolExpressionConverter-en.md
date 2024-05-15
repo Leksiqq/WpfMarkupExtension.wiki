@@ -30,4 +30,4 @@ incomplete implementation of the `IMultiValueConverter` interface, which impleme
      </Style>
 ````
 
-**Previously:** ([DataSwitch](DataSwitch-en)) **Start:**([Review](Review)) **Next:**([DataGridManager](DataGridManager-en))
+**Before:** ([DataSwitch](DataSwitch-en)) **Start:**([Review](Review)) **Next:**([DataGridManager](DataGridManager-en))
