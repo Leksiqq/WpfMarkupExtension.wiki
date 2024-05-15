@@ -13,7 +13,8 @@
         <Style.Triggers>
             <l:DataSwitch>
                 <l:DataSwitch.Binding>
-                    <MultiBinding Converter="{StaticResource BoolExpressionConverter}" ConverterParameter="@0 | @1">
+                    <MultiBinding Converter="{StaticResource BoolExpressionConverter}" 
+                        ConverterParameter="@0 | @1">
                         <Binding Path="Value" Converter="{StaticResource IsNullConverter}"/>
                         <Binding Path="IsReadonly"/>
                     </MultiBinding>
