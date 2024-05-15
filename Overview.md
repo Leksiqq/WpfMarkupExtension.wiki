@@ -6,11 +6,11 @@ The **Net.Leksi.WpfMarkupExtension** library is designed to extend WPF markup. I
 * [ParameterizedResource](ParameterizedResource-en) - analogue of `StaticResourceExtension`, which allows using resources with parameters that can be replaced with different values in the markup.
 * [XamlServiceProviderCatcher](XamlServiceProviderCatcher-en) - allows using [ParameterizedResource](ParameterizedResource-en) in code.
 * [BindingProxy](BindingProxy-en) is a universal resource that can serve as a link to any object or act as a binding.
-* [BindingProxyMarkup](BindingProxyMarkup-ru) - used when you need to place a binding value where a markup extension is required.
-* [IUniversalConverter](IUniversalConverter-ru) - combines the `System.Windows.Data.IValueConverter` and `System.Windows.Data.IMultiValueConverter` interfaces for convenience.
+* [BindingProxyMarkup](BindingProxyMarkup-en) - used when you need to place a binding value where a markup extension is required.
+* [IUniversalConverter](IUniversalConverter-en) - combines the `System.Windows.Data.IValueConverter` and `System.Windows.Data.IMultiValueConverter` interfaces for convenience.
 * [DataSwitch](DataSwitch-en) - used instead of a large number of `DataTrigger` that have the same binding but different trigger values. Reduces both the XAML text and the number of calls to the binding source.
-* [BoolExpressionConverter](BoolExpressionConverter) - an incomplete implementation of the `IMultiValueConverter` interface, which implements the `object Convert(object[] values, Type targetType, object parameter, CultureInfo culture)` method, which is passed an array of `bool` values, `values` and a string describing the Boolean expression above them. Returns the result of evaluating an expression.
-* [DataGridManager](DataGridManager-ru) - auxiliary class for working with `DataGrid`.
+* [BoolExpressionConverter](BoolExpressionConverter-en) - incomplete implementation of the `IMultiValueConverter` interface, which implements the `object Convert(object[] values, Type targetType, object parameter, CultureInfo culture)` method, which is passed an array of `bool` values `values ` and a string describing the Boolean expression above them, as `parameter`. Returns the result of evaluating an expression.
+* [DataGridManager](DataGridManager-en) - auxiliary class for working with `DataGrid`.
 You can learn how to use the library using the [demo application](Demo).
 
 Sources are [here](../tree/master)
