@@ -1,1 +1,1 @@
-**Раньше:** ([DataSwitch](DataSwitch-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([DataGridManager](DataGridManager))
+**Раньше:** ([DataSwitch](DataSwitch-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([DataGridManager](DataGridManager-ru))
