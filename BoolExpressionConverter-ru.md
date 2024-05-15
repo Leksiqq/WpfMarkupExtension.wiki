@@ -30,4 +30,4 @@
     </Style>
 ````
 
-**Раньше:** ([DataSwitch](DataSwitch-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([DataGridManager](DataGridManager-ru))
+**Раньше:** ([DataSwitch](DataSwitch-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([Демо](Демо))
