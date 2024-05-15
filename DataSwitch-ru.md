@@ -39,4 +39,4 @@
 
 
 
-**Раньше:** ([BindingProxy](BindingProxy-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([Демо](Демо))
+**Раньше:** ([BindingProxy](BindingProxy-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([BoolExpressionConverter](BoolExpressionConverter-ru))
