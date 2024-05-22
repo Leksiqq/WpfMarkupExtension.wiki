@@ -22,14 +22,16 @@ parameter search is performed:
 ```
 <l:ParameterizedResource ResourceKey="ResourceKeyValue"/>
 ```
-* `Replaces` is an array of strings describing parameter substitutions. Inherited by upstream `ProvideValue` calls on the stack. If substitution is required, the latest definition encountered in the `ProvideValue` call stack is used. Syntax options:
-     * in attribute: `{l:ParameterizedResource ResourceKeyValue, Replaces=$param1:replace1|$param2:replace2... }`
+* `Replaces` is an array of strings or/and `BindingProxy` describing parameter substitutions. Inherited by upstream `ProvideValue` calls on the stack. If substitution is required, the latest definition encountered in the `ProvideValue` call stack is used. Syntax options:
+     * in attribute: `{l:ParameterizedResource ResourceKeyValue, Replaces=$param1:replace1|$param2:replace2... }` - only strings can be used;
      * in element:
 ```
 <l:ParameterizedResource ResourceKey="ResourceKeyValue">
      <x:Array Type="sys:String">
          <sys:String>$param1:replace1</sys:String>
          <sys:String>$param2:replace2</sys:String>
+         <l:BindingProxy Name="$param3" Value="{Binding ...}"/>
+         <l:BindingProxy Name="$param4" Value="{x:Null}"/>
          ...
      </x:Array>
      ...
@@ -42,6 +44,8 @@ or
          <x:Array Type="sys:String">
              <sys:String>$param1:replace1</sys:String>
              <sys:String>$param2:replace2</sys:String>
+             <l:BindingProxy Name="$param3" Value="{Binding ...}"/>
+             <l:BindingProxy Name="$param4" Value="{x:Null}"/>
              ...
          </x:Array>
      </l:ParameterizedResource.Replaces>
