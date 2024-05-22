@@ -20,14 +20,16 @@
 ```
 <l:ParameterizedResource ResourceKey="ResourceKeyValue"/>
 ```
-* `Replaces` - массив строк, описывающий подстановки параметров. Наследуется вышележащими вызовами `ProvideValue` в стеке. При необходимости подстановки используется самое позднее встреченное в стеке вызовов `ProvideValue` определение. Варианты синтаксиса: 
-    * в атрибуте: `{l:ParameterizedResource ResourceKeyValue, Replaces=$param1:replace1|$param2:replace2... }`
+* `Replaces` - массив строк и/или именованных `BindingProxy`, описывающий подстановки параметров. Наследуется вышележащими вызовами `ProvideValue` в стеке. При необходимости подстановки используется самое позднее встреченное в стеке вызовов `ProvideValue` определение. Варианты синтаксиса: 
+    * в атрибуте: `{l:ParameterizedResource ResourceKeyValue, Replaces=$param1:replace1|$param2:replace2... }` - возможно только использование строк;
     * в элементе:
 ```
 <l:ParameterizedResource ResourceKey="ResourceKeyValue">
-    <x:Array Type="sys:String">
+    <x:Array Type="sys:Object">
         <sys:String>$param1:replace1</sys:String>
         <sys:String>$param2:replace2</sys:String>
+        <l:BindingProxy Name="$param3" Value="{Binding ...}"/>
+        <l:BindingProxy Name="$param4" Value="{x:Null}"/>
         ...
     </x:Array>
     ...
@@ -40,6 +42,8 @@
         <x:Array Type="sys:String">
             <sys:String>$param1:replace1</sys:String>
             <sys:String>$param2:replace2</sys:String>
+            <l:BindingProxy Name="$param3" Value="{Binding ...}"/>
+            <l:BindingProxy Name="$param4" Value="{x:Null}"/>
             ...
         </x:Array>
     </l:ParameterizedResource.Replaces>    
