@@ -16,6 +16,7 @@ parameter search is performed:
 
 **Important!** Note that when using parameters, the resource must be declared with the `x:Shared="False"` attribute, otherwise the substitution will only be done once, when a single instance is created!
 ### Properties
+* `public static bool DefaultStrict { get; set; } = false;` - default value for the `Strict` property of class instances.
 * `ResourceKey` - Gets or sets the key value passed by this static resource reference. The key is used to return an object that has the corresponding key in the resource dictionary. Syntax options:
      * in attribute: `{l:ParameterizedResource ResourceKeyValue ... }`
      * in element:
