@@ -80,7 +80,7 @@ or
 ```
 <l:ParameterizedResource ResourceKey="ResourceKeyValue", Verbose="VerboseValue"/>
 ```
-* `Strict` - boolean variable, default - `true` - throws `System.Windows.Markup.XamlParseException` if some parameter is not substituted. A value of `false` causes the appropriate message to be printed to the console, provided that the application is compiled as a "Console Application". Syntax options:
+* `Strict` - boolean variable, default - value of the static property `DefaultSrict` - throws `System.Windows.Markup.XamlParseException` if some parameter is not substituted. A value of `false` causes the appropriate message to be printed to the console, provided that the application is compiled as a "Console Application". Syntax options:
      * in attribute - `{l:ParameterizedResource ResourceKeyValue, Strict=False... }`
      * in element:
 ```
