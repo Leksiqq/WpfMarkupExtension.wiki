@@ -36,4 +36,4 @@ When you click on the "Красный конвертер" or "Синий кон�
 
 Calls to the `Text` property of the `TextBox` element are displayed on the console peeking out from behind the window through the converter with the appropriate parameters, and it is clear that in the case of `<DataSwitch>` the call occurs once, and in the case of `<DataTrigger>` - number of times equal to the number of options.
 
-**Before:** ([BoolExpressionConverter](BoolExpressionConverter-en)) **Start:**([Overview](Overview))
+**Before:** ([ConverterProxy](ConverterProxy-en)) **Start:**([Overview](Overview))
