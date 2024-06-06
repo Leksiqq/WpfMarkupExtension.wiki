@@ -2,4 +2,4 @@
 
 
 
-**Раньше:** ([BoolExpressionConverter](BoolExpressionConverter-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([Демо](Демо-ru))
+**Before:** ([BoolExpressionConverter](BoolExpressionConverter-en)) **Start:**([Overview](Overview)) **Next:**([Demo](Demo))
