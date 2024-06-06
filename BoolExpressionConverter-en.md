@@ -30,4 +30,4 @@ incomplete implementation of the `IMultiValueConverter` interface, which impleme
      </Style>
 ````
 
-**Before:** ([DataSwitch](DataSwitch-en)) **Start:**([Overview](Overview)) **Next:**([Demo](Demo))
+**Before:** ([DataSwitch](DataSwitch-en)) **Start:**([Overview](Overview)) **Next:**([ConverterProxy](ConverterProxy-ru))
