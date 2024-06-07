@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # ConverterProxy class
 
 an adapter that is a `MarkupExtension` for `IValueConverter` or `IMultiValueConverter` converters, which are not `MarkupExtension` and cannot become one, since they are already inherited from another type, but are required where `MarkupExtension` is expected.
