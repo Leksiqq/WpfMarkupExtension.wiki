@@ -29,7 +29,7 @@ In `MainWindow.xaml.cs`:
 ...
      ParameterizedResourceExtension pre = new("ValueCellTemplate");
      pre.Replaces = new string[] { $"$path:{path}" };
-     datatemplate? template = pre.ProvideValue((FindResource("SPC") as XamlServiceProviderCatcher)!.ServiceProvider!) as DataTemplate;
+     datatemplate? template = pre.ProvideValue((FindResource("SPC") as XamlServiceProviderCatcher)!) as DataTemplate;
 ...
 ```
 
